@@ -5,7 +5,6 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import About from './pages/About';
-import Products from './pages/Products';
 import Pricing from './pages/Pricing';
 import Contact from './pages/Contact';
 import Features from './pages/Features';
@@ -30,7 +29,6 @@ function App() {
                     <Routes>
                         <Route path="/" element={<Home />} />
                         <Route path="/about" element={<About />} />
-                        <Route path="/products" element={<Products />} />
                         <Route path="/pricing" element={<Pricing />} />
                         <Route path="/contact" element={<Contact />} />
                         <Route path="/features" element={<Features />} />
